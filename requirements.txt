@@ -1,0 +1,10 @@
+pandas
+numpy
+chardet
+transformers
+torch
+plotly
+seaborn
+matplotlib
+scikit-learn
+nbformat
